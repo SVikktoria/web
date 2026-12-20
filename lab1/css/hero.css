@@ -1,0 +1,78 @@
+.hero {
+  position: relative;
+  background-color: var(--color-bg-hero);
+  min-height: 937px;
+  overflow: hidden;
+}
+
+.hero__bg-scene {
+  position: absolute;
+  top: -68px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1734px;
+  height: 1005px;
+  max-width: none;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero__container {
+  padding-top: 30px;
+}
+
+.hero__content {
+  max-width: 540px;
+}
+
+.hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 40px;
+}
+
+.hero__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border-radius: 5px;
+}
+
+.hero__btn:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px);
+}
+
+.hero__btn-arrow {
+  font-size: 18px;
+}
+
+.hero__btn:hover .hero__btn-arrow {
+  transform: translateX(6px);
+}
+
+.hero__truck {
+  position: absolute;
+  left: 0;
+  bottom: -20px;
+  z-index: 3;
+  width:500px;
+  max-width: 55%;
+}
+

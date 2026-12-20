@@ -1,0 +1,7 @@
+@import "./reset.min.css";
+@import "./normalize.min.css";
+@import "./variables.css";
+@import "./global.css";
+@import "./header.css";
+@import "./hero.css";
+@import "./sections.css";
