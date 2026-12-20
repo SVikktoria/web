@@ -1,0 +1,16 @@
+:root {
+    --color-primary: #EE4D47;
+    --color-primary-hover: #D83C36;
+    --color-bg-hero: #FAF3EE;
+    --color-bg-card: #FFFFFF;
+    --color-text-main: #402B2B;
+    --color-text-muted: #665F5F;
+    --color-quote-bg: #FDEEE9;
+    --color-white: #FFFFFF;
+
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Rubik', sans-serif;
+
+    --transition-fast: 0.25s ease;
+    --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}

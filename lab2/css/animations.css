@@ -1,0 +1,38 @@
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Фургон в'їжджає зліва і зупиняється на своєму місці */
+@keyframes driveIn {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(238, 77, 71, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(238, 77, 71, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(238, 77, 71, 0);
+  }
+}
+
+.hero__btn {
+  animation: pulseGlow 2s infinite;
+}
